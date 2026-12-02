@@ -1,0 +1,4 @@
+project_id = "fevveifmzbcnoqauvaix"
+
+[functions.game-logic]
+verify_jwt = false
