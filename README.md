@@ -4,7 +4,7 @@ A two-player web game where you race someone else to name a compound from its fo
 
 Live: chem-race.lovable.app
 
-Built with a classmate over about 25 hours across a month, 2025–26, and used in study sessions at school.
+
 
 Trying it on your own: it needs two players. Open the link in a normal window and a private window, hit Create Game in one, then Join Game in the other with the five-character room code.
 
